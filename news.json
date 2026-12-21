@@ -1,212 +1,407 @@
 {
-  "updated": "2026-12-20T20:55:50.199291Z",
+  "updated": "2026-12-21T03:11:43.517865Z",
   "items": [
     {
-      "title": "生成AIイラストでイケオジになった「鬼日向」水野勝成のモデルは… 愛知県刈谷市で謎解きイベントに登場 - 中日新聞Web",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VzRCQkRlX0thcFZwWDYyZmd3THk2cUFab2dMbDVEd2dxRjVEQzVEb3BNSGlpLW1CS29hQkd3U1BWVTdwRHY1Rk5Zakc1dTNIcGRPSw?oc=5",
-      "pubDate": "2026-12-20T20:10:00Z",
+      "title": "音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一",
+      "link": "https://gigazine.net/news/20261221-gpt-live-1-2/",
+      "pubDate": "2026-12-21T03:10:00Z",
+      "source": "GIGAZINE",
+      "category": "AI全般",
+      "memo": "「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。続きを読む...",
+      "summaryLines": [
+        "「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.",
+        "AIの使われ方や競争環境が変わる可能性があります。",
+        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
+      ]
+    },
+    {
+      "title": "Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能",
+      "link": "https://gigazine.net/news/20261221-gemini-helium/",
+      "pubDate": "2026-12-21T03:05:00Z",
+      "source": "GIGAZINE",
+      "category": "AI全般",
+      "memo": "Googleがスピードと効率性を追求して設計したAIモデル「Gemini Helium」を2026年12月19日に発表しました。Claude Opus 5.5…",
+      "summaryLines": [
+        "Googleがスピードと効率性を追求して設計したAIモデル「Gemini Helium」を2026年12月19日に発表しました。",
+        "AIの使われ方や競争環境が変わる可能性があります。",
+        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
+      ]
+    },
+    {
+      "title": "災害時のAI利用、復興期は直後の1.8倍に セールスフォース調査 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0NmNQQThxTi1ON0NQa2JOZnpIOGRhV1RLaEo2SUtyVTd0TkEzUFhEbmFta2dIQlpxcGFFLTJGS0N4em1YTjd1MUdib3dpcUs1MWppbEVES0dhNGtMelA0UTJ4bF80eDlGbThSeQ?oc=5",
+      "pubDate": "2026-12-21T03:04:26Z",
+      "source": "Google News: AI",
+      "category": "AI全般",
+      "memo": "災害時のAI利用、復興期は直後の1.8倍に セールスフォース調査 日本経済新聞",
+      "summaryLines": [
+        "災害時のAI利用、復興期は直後の1.",
+        "AIの使われ方や競争環境が変わる可能性があります。",
+        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
+      ]
+    },
+    {
+      "title": "Bluefield EnergyのAIアグリゲーション戦略 複数の電力市場を活用する高度運用とは - ソーラージャーナル",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByOHN0V3R1NlR2bUNnNjFpSnRaenhTOTJISV9ub2pHYmVlM1U5eV83UUFsOEs2bHpRN1piRjNLSFdZVmRLQlFqMlpQQVRocFk?oc=5",
+      "pubDate": "2026-12-21T03:02:17Z",
+      "source": "Google News: AI",
+      "category": "AI全般",
+      "memo": "Bluefield EnergyのAIアグリゲーション戦略 複数の電力市場を活用する高度運用とは ソーラージャーナル",
+      "summaryLines": [
+        "Bluefield EnergyのAIアグリゲーション戦略 複数の電力市場を活用する高度運用とは ソーラージャーナル",
+        "AIの使われ方や競争環境が変わる可能性があります。",
+        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
+      ]
+    },
+    {
+      "title": "ChatGPT for Marketing、サイバーエージェントの「極ホーダイ」ほか 広報がおさえておきたい生成AIニュース（12月14日〜20日） - 共同通信PRワイヤー",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85WlpBRld5VnZHT0FEYU42bTlMb1U2VGVHTm5oZDhMUzQ1ZWxaSG9tWDdVWHpEcjFEcWhGVUpKWS1IUFhGdjgzNGdZWVFmSHZJVkZ6UkxkZw?oc=5",
+      "pubDate": "2026-12-21T03:02:09Z",
       "source": "Google News: 生成AI",
       "category": "AI全般",
-      "memo": "生成AIイラストでイケオジになった「鬼日向」水野勝成のモデルは… 愛知県刈谷市で謎解きイベントに登場 中日新聞Web",
+      "memo": "ChatGPT for Marketing、サイバーエージェントの「極ホーダイ」ほか 広報がおさえておきたい生成AIニュース（12月14日〜20日） 共同通信…",
       "summaryLines": [
-        "生成AIイラストでイケオジになった「鬼日向」水野勝成のモデルは… 愛知県刈谷市で謎解きイベントに登場 中日新聞Web",
+        "ChatGPT for Marketing、サイバーエージェントの「極ホーダイ」ほか 広報がおさえておきたい生成AIニュース（12月14日〜20日） 共同通信PRワイヤー",
         "AIの使われ方や競争環境が変わる可能性があります。",
         "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
       ]
     },
     {
-      "title": "検察不適切発言 ＡＩ検出 - 下野新聞社",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMGdUSEltRjRQWE90V21yeG5oRDZPOHpuZUdmbWt2azd1cG5wWnlpNVVadjNKeU1sNkJRc3JlTjdWdUlzSTlQTllRNDFlbjNFVUhzNzIyaVEyMkk?oc=5",
-      "pubDate": "2026-12-20T20:07:23Z",
+      "title": "売上目標を課されたAIが実験で循環取引 高値の不正は一文で消え赤字に（いけとも） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVkJoZFJ5b183cmktalNheERla1NCUFc5aEItNWpOVnVHNlZyaGpxMkxQX3pDX0ZiVzVCVlh0dUhncjJWMXY1U2t0cmplOE01MW1xeUgwMVNGODhLNXQ1RmhkSDV2LWZTUVFkdUxNX2JSNTd6RHlrNlRpd1QyaDNCdXVKckNsQVBv?oc=5",
+      "pubDate": "2026-12-21T03:01:25Z",
       "source": "Google News: AI",
       "category": "AI全般",
-      "memo": "検察不適切発言 ＡＩ検出 下野新聞社",
+      "memo": "売上目標を課されたAIが実験で循環取引 高値の不正は一文で消え赤字に（いけとも） - エキスパート Yahoo!ニュース",
       "summaryLines": [
-        "検察不適切発言 ＡＩ検出 下野新聞社",
+        "売上目標を課されたAIが実験で循環取引 高値の不正は一文で消え赤字に（いけとも） - エキスパート Yahoo!",
         "AIの使われ方や競争環境が変わる可能性があります。",
         "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
       ]
     },
     {
-      "title": "中国のペロブスカイト量産に疑問／キオクシアの屋台骨は傍流から／AIは無教養（2026年12月21日版） - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSkVIdWlwdE4wSVMwYUpkQnZqekJmSXF4a0pvUVZrUWdEZWMxMHh2S0tqR3pvdXFXVzJVNlZYZlhoVHdiZFVKNEp5bjQ3S3NhdDdkbEdzVElzUjJlckxjZnRrSnl5akl2c0E?oc=5",
-      "pubDate": "2026-12-20T20:03:09Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "中国のペロブスカイト量産に疑問／キオクシアの屋台骨は傍流から／AIは無教養（2026年12月21日版） 日経ビジネス電子版",
-      "summaryLines": [
-        "中国のペロブスカイト量産に疑問／キオクシアの屋台骨は傍流から／AIは無教養（2026年12月21日版） 日経ビジネス電子版",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "検察の取り調べ適正化へ AIで不適切発言検出 - 聖教新聞",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKTWVEQVk5S2l4YkFma2RPemtabjYtbWlVZDY4bTJIazhObWx6YUdLcENqM1VwSDFGd0ZpNG8ycDdkWEI3eXlJQTgyTm5KU3EwQ1hlNkJLWjMtM0ZhMnp1YTZRWERac1cxVmJHSm04azB4ME9VU2hFNw?oc=5",
-      "pubDate": "2026-12-20T20:02:30Z",
+      "title": "フィジカルAI研修に「ヒト型ロボットアプリ開発研修（Unitree G1専用）」を追加 RobotMateHub - ロボスタ",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sdS1TdFZ2d1N0UUhDYmFFc3dhTEdjbG9yeXZLUGxHME5VMXJET04zN29JWndPbklkRUZvVmJFcU1IbGhsNlE4bnFOUWtRN0tFY1piVjl0QmZxRjllTlJiRDZ6MWg?oc=5",
+      "pubDate": "2026-12-21T03:00:02Z",
       "source": "Google News: AI",
       "category": "AI全般",
-      "memo": "検察の取り調べ適正化へ AIで不適切発言検出 聖教新聞",
+      "memo": "フィジカルAI研修に「ヒト型ロボットアプリ開発研修（Unitree G1専用）」を追加 RobotMateHub ロボスタ",
       "summaryLines": [
-        "検察の取り調べ適正化へ AIで不適切発言検出 聖教新聞",
+        "フィジカルAI研修に「ヒト型ロボットアプリ開発研修（Unitree G1専用）」を追加 RobotMateHub ロボスタ",
         "AIの使われ方や競争環境が変わる可能性があります。",
         "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
       ]
     },
     {
-      "title": "AI時代の人的資本経営は「開示」から「投資」へ、次に問われるもの - 日経BP",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVYUp4bzZIcnRRa1M2ZTh3dkotTlRzNW1jVGtKbmF1cTNmUl8wZnd5UGlESjB1cElsbHFQLThwUG9nOGlLb0VyU1c2Q2xWT2FXQV9YOWRvUTVnRlR3UGE3dnZxcVpNRmdYY3BObHhZTkNzNWM3NkNhb1g4a2s?oc=5",
-      "pubDate": "2026-12-20T20:01:59Z",
+      "title": "ネオジャパン、グループウエアに生成AI機能 - 日刊工業新聞",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1djEtdVN0SkRYbFNwYmwtTUw3LVRaMjFyU3RCYWdPMEl6MThJRXZJVmFDY0trVnNsN2VybFpyUzd6ZE0tRDdMbUVIX2xsMHpHNnMwN1dUNk0?oc=5",
+      "pubDate": "2026-12-21T03:00:00Z",
       "source": "Google News: AI",
       "category": "AI全般",
-      "memo": "AI時代の人的資本経営は「開示」から「投資」へ、次に問われるもの 日経BP",
+      "memo": "ネオジャパン、グループウエアに生成AI機能 日刊工業新聞",
       "summaryLines": [
-        "AI時代の人的資本経営は「開示」から「投資」へ、次に問われるもの 日経BP",
+        "ネオジャパン、グループウエアに生成AI機能 日刊工業新聞",
         "AIの使われ方や競争環境が変わる可能性があります。",
         "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
       ]
     },
     {
-      "title": "2027世界経済総予測：米AI産業の収益性競争が始まる 城田真琴 - 週刊エコノミスト Online",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Tb1puM3FiUF9RX3h2SERIWjhMWW1QMnJSOVR5SE1vbUNibGpqU0NnNHZiSkxUVzI3enViUUZJcTFNUlJmWGJ3TXBYaktzMjhadWtEaE9nZExJVG5IYUlUNzFiMjdCWGg5eHJmeDc2LTVyU3JhZXkwR2hxSlFVVXc?oc=5",
-      "pubDate": "2026-12-20T20:01:07Z",
-      "source": "Google News: AI",
-      "category": "AI全般",
-      "memo": "2027世界経済総予測：米AI産業の収益性競争が始まる 城田真琴 週刊エコノミスト Online",
-      "summaryLines": [
-        "2027世界経済総予測：米AI産業の収益性競争が始まる 城田真琴 週刊エコノミスト Online",
-        "AIの使われ方や競争環境が変わる可能性があります。",
-        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
-      ]
-    },
-    {
-      "title": "在宅か出勤か？研究者でも分かれる見解…AI導入で複雑化するアメリカ労使の駆け引き、私たちに今、問われていること - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdENYY1cyd2VtN1lwRE5tbVdJdFBQWC1NT2EtX3BhQjRpeVlrakVyVENnOGNoQ3lpaUFPZTFCY0o4eHVqR1Fxc1NLM3hDX1FvbnhFZUJYUjBLMnRGZVN0VjdjejFMNWkwY0tzNk53VjlIT1pMemNteG5GdUVSazk3dUtMYm5rSUNxemN3S0hn?oc=5",
-      "pubDate": "2026-12-20T20:00:36Z",
-      "source": "Google News: AI",
-      "category": "AI全般",
-      "memo": "在宅か出勤か？研究者でも分かれる見解…AI導入で複雑化するアメリカ労使の駆け引き、私たちに今、問われていること Yahoo!ニュース",
-      "summaryLines": [
-        "在宅か出勤か？",
-        "AIの使われ方や競争環境が変わる可能性があります。",
-        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
-      ]
-    },
-    {
-      "title": "Hi3D AI、GameBusiness.jpと共催でゲーム開発者向けセミナー「AIと作る、次のゲーム制作現場」を開催 ドリコム・アイディスと「AI 3Dをゲーム制作の現場でどう使うか」を議論 | OCEANO HK HOLDING LIMITEDのプレスリリース - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pMWVwVjYyZmx1RjBuanJvS1FNWTgyWkczckk0ZnozNjN3TERoT21KZ3RFOUZTdW12Y0xxUUlwM3BtWEZqUXdFMXpEN29HZzBnNTJlWkJWdlVXVkhGTEFBNmxGV29ybUpkYUZ3?oc=5",
-      "pubDate": "2026-12-20T20:00:01Z",
-      "source": "Google News: 生成AI",
-      "category": "AI全般",
-      "memo": "Hi3D AI、GameBusiness.jpと共催でゲーム開発者向けセミナー「AIと作る、次のゲーム制作現場」を開催 ドリコム・アイディスと「AI 3Dをゲ…",
-      "summaryLines": [
-        "Hi3D AI、GameBusiness.",
-        "AIの使われ方や競争環境が変わる可能性があります。",
-        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
-      ]
-    },
-    {
-      "title": "冷めたAI相場の熱狂 強さ問われる経済圏、視線は導入企業へ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklrWGFPbkxzVV9JeUc3QTNxdDNFOEVzT1dqcFBPSlRvNFd0MXV2WnJSTWxtUjlVckR0TkdzdVE2U3V3YW04NmF2M2VpTlBuN1ZfTTZPR1VxWHBXbUpDODF4NklGSzRNQ3FmYw?oc=5",
-      "pubDate": "2026-12-20T20:00:00Z",
-      "source": "Google News: AI",
-      "category": "AI全般",
-      "memo": "冷めたAI相場の熱狂 強さ問われる経済圏、視線は導入企業へ 日本経済新聞",
-      "summaryLines": [
-        "冷めたAI相場の熱狂 強さ問われる経済圏、視線は導入企業へ 日本経済新聞",
-        "AIの使われ方や競争環境が変わる可能性があります。",
-        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
-      ]
-    },
-    {
-      "title": "イオレ、AIでサイバー攻撃再現 脆弱性診断テスト提供へ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYTmkxM3p3UjRFU1NDcFhHM1hicVBhVEZhMjZLMVBvQngxNjdia2tybVVmV3VLaUdXSUFBc0pXb3oybFV0ZUpQM1lFS2xrWTl1aGtfQTRoQTJmeXZTWDlUcFZWekFsWFltQnI2dA?oc=5",
-      "pubDate": "2026-12-20T20:00:00Z",
-      "source": "Google News: AI",
+      "title": "韓国KT・Yonsei University Health System、FHIR標準準拠のオープン型医療AIプラットフォームに着手…2027年上半期に試験適用へ - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91bmdiZmQzRGVDdTY5WTJDRTB6YUk1YUJIekhxcUdaUUduNEVweWNXRU1aVU96RHo1VlU2UzBIbmVKeFJSNlMtd0R5em1iUTZSdGFSczZLY1RvM2VZU0JObWtlak1ZVlJ4bEhyWnJwYkw4UVNC?oc=5",
+      "pubDate": "2026-12-21T02:35:00Z",
+      "source": "Google News: 医療AI",
       "category": "医療AI",
-      "memo": "イオレ、AIでサイバー攻撃再現 脆弱性診断テスト提供へ 日本経済新聞",
+      "memo": "韓国KT・Yonsei University Health System、FHIR標準準拠のオープン型医療AIプラットフォームに着手…2027年上半期に試験適…",
       "summaryLines": [
-        "イオレ、AIでサイバー攻撃再現 脆弱性診断テスト提供へ 日本経済新聞",
+        "韓国KT・Yonsei University Health System、FHIR標準準拠のオープン型医療AIプラットフォームに着手…2027年上半期に試験適用へ BigGo ファイ…",
         "医療現場での安全性、精度、運用体制に関わる動きです。",
         "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
       ]
     },
     {
-      "title": "米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0and1Y3ZXaHE1MGZPWFJRaHlDa29IR1F5Mk9oYlQxdmF3NmVwOVl4QmpYTFBjdXVwbDYyNUdXcndQZ1dod3ptMXVMbUQ?oc=5",
-      "pubDate": "2026-12-20T19:00:00Z",
+      "title": "国レベルのAI規制、ついに機運高まる | The Wall Street Journal発 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAydDIzX3JBNU5IQ0FjUS1vc19HVXE1WUhGd1o1MTVOcnNoVkctNWwyZDhQYzBXd29heVduN1BxQmt2MndMejZTUkhraks?oc=5",
+      "pubDate": "2026-12-21T02:06:00Z",
       "source": "Google News: AI",
-      "category": "中国AI",
-      "memo": "米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 ダイヤモンド・オンライン",
-      "summaryLines": [
-        "米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 ダイヤモンド・オンライン",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "上院、AIチップ輸出規制パッケージを可決し、下院へ送付 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXlqVThyZW1Vam1Gd3dwMGJUemV0UEU1TW1IaWs3UktjdFczT1BXLWZ0SWFGNUV0eTh4RVRPLTZ3WTQwLWVhTlVLWUUxbE1RenUxZXh6bDlzTndDWjc3YlJUVkhuQW5pSi1wTDhmUzhoOElJLS1lbW5fT1BBa00wenBzNTZ5dHRqNTFKa3ByQVFIOTA?oc=5",
-      "pubDate": "2026-12-20T18:14:03Z",
-      "source": "Google News: 生成AI",
       "category": "AI規制・著作権",
-      "memo": "上院、AIチップ輸出規制パッケージを可決し、下院へ送付 Unite.AI",
+      "memo": "国レベルのAI規制、ついに機運高まる | The Wall Street Journal発 ダイヤモンド・オンライン",
       "summaryLines": [
-        "上院、AIチップ輸出規制パッケージを可決し、下院へ送付 Unite.",
+        "国レベルのAI規制、ついに機運高まる | The Wall Street Journal発 ダイヤモンド・オンライン",
         "AI利用ルールやクリエイター保護の実務に関わる論点です。",
         "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
       ]
     },
     {
-      "title": "中国をにらむアンスロピック、「クロード」活用のAI開発を制限 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGZFZEJmeUdURENHRTVzMjdkdzdHaXJaT1BuSG1fdGthWnNQRmZLM2RNMW54ODFpa0pNaVB2eVZXQ0NEYTl5R0VLODd4ZTNJQ1J5VDhHa1NtNmxMc21ma01CdW1vYUtFLVZSalFSNGU2cDIwLV9hcjUwYktZT2pwQw?oc=5",
-      "pubDate": "2026-12-20T15:34:00Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "中国をにらむアンスロピック、「クロード」活用のAI開発を制限 조선일보",
-      "summaryLines": [
-        "中国をにらむアンスロピック、「クロード」活用のAI開発を制限 조선일보",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "中国主導のＡＩ機構始動、上海で理事会 - NNAアジア",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zS2puSVNETWRoTlRSLXc4bk5VTFFHWk5NYzY3SDNTMGZMM1lVWmFOVllfLVNrNjBNUlQ3b2czQS1ZWEZPZmc?oc=5",
-      "pubDate": "2026-12-20T15:00:00Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "中国主導のＡＩ機構始動、上海で理事会 NNAアジア",
-      "summaryLines": [
-        "中国主導のＡＩ機構始動、上海で理事会 NNAアジア",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "中国製AIハッキングツールが猛威、世界の金融システムに新たな脅威 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Tc3hHV2ZGT3R6LUUyZU5mMlg0M3I2LTBTcm9hcGdfcVN0WHRtbjVleEJocVZlSmh5ZGV2dTdmZVBsT05LdTEzdkNXWTlUM0pfSVh2Tjl6OFJOLUZvRXhlRFQ5X255bHBJRXRRM05rSVk?oc=5",
-      "pubDate": "2026-12-20T13:34:41Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "中国製AIハッキングツールが猛威、世界の金融システムに新たな脅威 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "summaryLines": [
-        "中国製AIハッキングツールが猛威、世界の金融システムに新たな脅威 Investing.",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "医療サービスの質の向上 ― ベトナムにおけるAIの実践的応用。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG5GY3VkeUZKbXA3T1hHcHE4eTI4cUEwZGVwWU5keVdCbURzdHV5WkZTNmpnOUVoenpWcFg5RERlQnZmOHFFREtZNXBzZXZ1Z0YwTDJIRVc0NS1PUV94NVF4RGFUcklQMl93X2dZdzVTZldlRXU5eWhlTnJLT3hFOFBtLTlvN0txTmJMZTY4N1pQM0dUOXpaLTNmYVVjZlBqT1ZXYw?oc=5",
-      "pubDate": "2026-12-20T13:27:08Z",
-      "source": "Google News: 医療AI",
+      "title": "生成AI時代の脆弱性対策、「外からのチェック」だけでは何を見落とす？ 開発を知るエンジニアが「中から確かめる」グレーボックス診断 - CodeZine",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pdzdRQzdXRjZoOTUtNTQxQXVFLS1iLU1JcUJFcHhaRlJOeWotUDV4N1ZfTTNvYkJvMnBoSXIxNndfZTJSVVY3ZTcwU0Fpampua0E?oc=5",
+      "pubDate": "2026-12-21T02:00:00Z",
+      "source": "Google News: 生成AI",
       "category": "医療AI",
-      "memo": "医療サービスの質の向上 ― ベトナムにおけるAIの実践的応用。 Vietnam.vn",
+      "memo": "生成AI時代の脆弱性対策、「外からのチェック」だけでは何を見落とす？ 開発を知るエンジニアが「中から確かめる」グレーボックス診断 CodeZine",
       "summaryLines": [
-        "医療サービスの質の向上 ― ベトナムにおけるAIの実践的応用。",
+        "生成AI時代の脆弱性対策、「外からのチェック」だけでは何を見落とす？",
         "医療現場での安全性、精度、運用体制に関わる動きです。",
         "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "AI独自供給網の構築急いだ中国 米国との攻防の舞台は東南アジアへ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZ2RtbFVxRHh1UGlMa2pUWFlIQ3c3VU1zelJCdzQ3bDhxVXo0b2F0U1gxYnp2VnNja2lHSThMZmJfYjJnbFQ2clc2LVFFbGQ3NXQ0Q3hoc2ltUFBoenBJek5GQmgxdUtVRnAyeQ?oc=5",
+      "pubDate": "2026-12-21T02:00:00Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "AI独自供給網の構築急いだ中国 米国との攻防の舞台は東南アジアへ 日本経済新聞",
+      "summaryLines": [
+        "AI独自供給網の構築急いだ中国 米国との攻防の舞台は東南アジアへ 日本経済新聞",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "オープンエイト、独自データを活用したビジネス特化型の動画生成AIエージェントを提供開始 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VX3RSUHdYOWt5R3dGdDIzeS1RcnpCZHF4Nl9xTHN0UzhreTN3V1dpTHhPTlRPNE1lRi1EcmRyZzAyOVJTVWdzMmhVdFhXSEdHcFI3WVRGSVc3SFlmY2hfeGZzMXEybGZQbHdJ?oc=5",
+      "pubDate": "2026-12-21T01:51:44Z",
+      "source": "Google News: 生成AI",
+      "category": "動画生成AI",
+      "memo": "オープンエイト、独自データを活用したビジネス特化型の動画生成AIエージェントを提供開始 PR TIMES",
+      "summaryLines": [
+        "オープンエイト、独自データを活用したビジネス特化型の動画生成AIエージェントを提供開始 PR TIMES",
+        "広告、教育、SNS向け動画制作のワークフローに影響します。",
+        "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
+      ]
+    },
+    {
+      "title": "アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ",
+      "link": "https://gigazine.net/news/20261221-tp-link-arqorem/",
+      "pubDate": "2026-12-21T01:38:00Z",
+      "source": "GIGAZINE",
+      "category": "中国AI",
+      "memo": "Wi-Fiルーターやスマートホーム機器を展開するTP-Link Systemsが、2026年12月18日に社名を「Arqorem」に変更したことを発表しました…",
+      "summaryLines": [
+        "Wi-Fiルーターやスマートホーム機器を展開するTP-Link Systemsが、2026年12月18日に社名を「Arqorem」に変更したことを発表しました。",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "空間トランスクリプトミクス市場、2035年までに20億5,000万米ドルに拡大予測｜がん研究、精密医療、AI活用型遺伝 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oVDdMdlNGclhnVUpxbXZ6YkhSSXJCM3JTOE5kNHpYS2tPV1pkbm1mRWplamZReXdYc1RNQ3lkdnJZR1FxZ3VubElxaHpza2FNZWNwQkJTb25WYnBIQnA3NTU4UWc4dHdPbFZqVUoyRmZrQmFBb2ozWEJLZw?oc=5",
+      "pubDate": "2026-12-21T01:36:13Z",
+      "source": "Google News: 医療AI",
+      "category": "医療AI",
+      "memo": "空間トランスクリプトミクス市場、2035年までに20億5,000万米ドルに拡大予測｜がん研究、精密医療、AI活用型遺伝 ニコニコニュース",
+      "summaryLines": [
+        "空間トランスクリプトミクス市場、2035年までに20億5,000万米ドルに拡大予測｜がん研究、精密医療、AI活用型遺伝 ニコニコニュース",
+        "医療現場での安全性、精度、運用体制に関わる動きです。",
+        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "pubDate": "2026-12-21T01:34:12Z",
+      "source": "ITmedia NEWS",
+      "category": "医療AI",
+      "memo": "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。人命や重要インフラなどに…",
+      "summaryLines": [
+        "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。",
+        "医療現場での安全性、精度、運用体制に関わる動きです。",
+        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "KTと延世医療院、医療AI基盤を共同構築 2026年上期にAIエージェント試験導入 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFlFVlJDVWdtYVdoUHdUVGlhTU84YWRnQVpHX0NJMEU1bUdvWlo3amJSaVB4OHdieWhRNjk2ZnpDa2ZNSVNiYVVZN3JUNC10eWp1aEhCWk1GRTdMc2hnbkt5NjN6QklqamhUaUZwSE8tdFdIWmxTMmZJZC11OGdoNzloU3B6Ui1GRGl0Wm91ZGFhRnRhOEhmWVpiQS1KTnU4aVU0YjdlbzZEZ1JoQmNxeF9uV3hZTXExc3pXZnRCQ3I2azZk?oc=5",
+      "pubDate": "2026-12-21T01:09:44Z",
+      "source": "Google News: 医療AI",
+      "category": "医療AI",
+      "memo": "KTと延世医療院、医療AI基盤を共同構築 2026年上期にAIエージェント試験導入 디지털투데이",
+      "summaryLines": [
+        "KTと延世医療院、医療AI基盤を共同構築 2026年上期にAIエージェント試験導入 디지털투데이",
+        "医療現場での安全性、精度、運用体制に関わる動きです。",
+        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "日本広告制作協会、「生成AI活用ガイドライン」全44ページを公開 - ICT教育ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56MDlmTWdVN1dqakt1R0pVSDVLTngxRWVFNWZBMkJnVFdrMnRCUHUteXBkWTY3b0VBUXhzUzRyY2JVb3dxSDc4T3Jiczg?oc=5",
+      "pubDate": "2026-12-21T00:55:46Z",
+      "source": "Google News: AI",
+      "category": "AI規制・著作権",
+      "memo": "日本広告制作協会、「生成AI活用ガイドライン」全44ページを公開 ICT教育ニュース",
+      "summaryLines": [
+        "日本広告制作協会、「生成AI活用ガイドライン」全44ページを公開 ICT教育ニュース",
+        "AI利用ルールやクリエイター保護の実務に関わる論点です。",
+        "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
+      ]
+    },
+    {
+      "title": "【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール",
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166368.html",
+      "pubDate": "2026-12-21T00:35:37Z",
+      "source": "PC Watch",
+      "category": "動画生成AI",
+      "memo": "Amazonにおいて、14型ノートPCのASUS「Zenbook SORA 14」が 直近価格から5万100円引きで、29万9,700円 にて購入できる。",
+      "summaryLines": [
+        "Amazonにおいて、14型ノートPCのASUS「Zenbook SORA 14」が 直近価格から5万100円引きで、29万9,700円 にて購入できる。",
+        "広告、教育、SNS向け動画制作のワークフローに影響します。",
+        "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
+      ]
+    },
+    {
+      "title": "米、日本企業3社を輸出規制の対象に AI半導体の流出に関与と判断 - CNET Japan",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRWE9zMHdaRjhZa1kxT1ZXa3JMTDRUSFZlNjdYdDI1TmdGZG1HRlpyVnF3cURtZjVSMUxqMUtJRUhwWVVkcFZCb1RfT0daV0U0Z3c?oc=5",
+      "pubDate": "2026-12-21T00:35:00Z",
+      "source": "Google News: AI",
+      "category": "AI規制・著作権",
+      "memo": "米、日本企業3社を輸出規制の対象に AI半導体の流出に関与と判断 CNET Japan",
+      "summaryLines": [
+        "米、日本企業3社を輸出規制の対象に AI半導体の流出に関与と判断 CNET Japan",
+        "AI利用ルールやクリエイター保護の実務に関わる論点です。",
+        "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
+      ]
+    },
+    {
+      "title": "中国：バイトダンス系が新型車載AIを発表、車内とクラウド連携 - ashu-chinastatistics.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zd1NnQ25rbmYzeUVvbDZsTnZVRENOTHV6SERQLXhqX0hPVk14bHVlemYxb05BeEl0WjdkNWZJT19lTm0xZmI2WEhrdUlNeU94UUQ4eExmdkFFZ0FfbVlkV2kyd0JxX3pz?oc=5",
+      "pubDate": "2026-12-21T00:29:00Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "中国：バイトダンス系が新型車載AIを発表、車内とクラウド連携 ashu-chinastatistics.com",
+      "summaryLines": [
+        "中国：バイトダンス系が新型車載AIを発表、車内とクラウド連携 ashu-chinastatistics.",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "遠隔医療・遠隔診療におけるAIの市場規模、シェア、動向、2031年までの世界予測（MarketsandMarkets） - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1naHBySFNURUJHX01xWjBZZmh0LTNlWWtjWnNlTGY1NzQwUDJ6SHg0U1c1RjdDLXAyNzdXZmF3aFp5b1FRQmJjTU93NWRlVkpLRlNjMHlOeUhkdDJpbVBrVnV3UnNEMkcwdDUyTHFIWGVLbFJqX3d6eEloSQ?oc=5",
+      "pubDate": "2026-12-21T00:09:17Z",
+      "source": "Google News: 医療AI",
+      "category": "医療AI",
+      "memo": "遠隔医療・遠隔診療におけるAIの市場規模、シェア、動向、2031年までの世界予測（MarketsandMarkets） ニコニコニュース",
+      "summaryLines": [
+        "遠隔医療・遠隔診療におけるAIの市場規模、シェア、動向、2031年までの世界予測（MarketsandMarkets） ニコニコニュース",
+        "医療現場での安全性、精度、運用体制に関わる動きです。",
+        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "AIは「使うもの」から「避けるもの」になった — 2026年、連邦規制が介入した年 - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16SFN4TzZicWg4TlVnV1lQZjMtcWNMNkoxOWdMSDdFOWltZlg5ZUxGVHFGam4xeU9ObzhhNDhLQVNnakNQT2dRb1UxcWpyZkF4LUhERjFWRGVLWUNMUTlEOU9SejRkRTJzMTBlSWJ3?oc=5",
+      "pubDate": "2026-12-20T23:39:41Z",
+      "source": "Google News: 生成AI",
+      "category": "AI規制・著作権",
+      "memo": "AIは「使うもの」から「避けるもの」になった — 2026年、連邦規制が介入した年 ai.freelance-job.com",
+      "summaryLines": [
+        "AIは「使うもの」から「避けるもの」になった — 2026年、連邦規制が介入した年 ai.",
+        "AI利用ルールやクリエイター保護の実務に関わる論点です。",
+        "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
+      ]
+    },
+    {
+      "title": "人には見える「予約ボタン」が、AIには見えない。無料診断「Agent Pass」に、AIが使えない入口を見つける新機能を追加 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uRG5YejdEZU1HMDZ6TlJ2WE1wNTVRX21CQi1YRVprd2xwV253Y0JPQVhob0F3aG9SOXRqMWJQQjRuNWM1VjBfRVZUekJpTWhiUXdtQlluOEI4emdMMW9qc2Y3cXJBREE0WjdR?oc=5",
+      "pubDate": "2026-12-20T22:50:01Z",
+      "source": "Google News: AI",
+      "category": "医療AI",
+      "memo": "人には見える「予約ボタン」が、AIには見えない。無料診断「Agent Pass」に、AIが使えない入口を見つける新機能を追加 PR TIMES",
+      "summaryLines": [
+        "人には見える「予約ボタン」が、AIには見えない。",
+        "医療現場での安全性、精度、運用体制に関わる動きです。",
+        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "好業績でもエヌビディアが急落した3つの要因「経営体制・中国規制・AI投資の採算性」 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51VzRQSGFfZEcxRDN4YWpGUEh6TlhjaTNpWkVDUVlocUdpNEhBYm1qeDF1cmpwQXJ1QkJXcnNST182S2dmVEFfYXdNOEpydW1WVTZJUi00SnJ6M2I0aHd2MDZB?oc=5",
+      "pubDate": "2026-12-20T22:30:00Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "好業績でもエヌビディアが急落した3つの要因「経営体制・中国規制・AI投資の採算性」 Infoseek",
+      "summaryLines": [
+        "好業績でもエヌビディアが急落した3つの要因「経営体制・中国規制・AI投資の採算性」 Infoseek",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "米上院、中国向けAI半導体の輸出管理強化法案を全会一致で可決 下院に可決を要請（ビジネス＋IT） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qbGVpUVlhcGxodVdwczNMMElCeThwbFo1ZTZCRzRWbGNiN0FralZ0OU1qbWdPa3V4ZmNIdFV5aFlxbWpfYmZ5TnNYcGlEMXdJZDNQNkhMQUYzekxKWUgyZTZQc1NWZ2hjQkZsUTNTVF8xN0M5MHVkRXZWWTdPUjA?oc=5",
+      "pubDate": "2026-12-20T22:17:44Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "米上院、中国向けAI半導体の輸出管理強化法案を全会一致で可決 下院に可決を要請（ビジネス＋IT） Yahoo!ニュース",
+      "summaryLines": [
+        "米上院、中国向けAI半導体の輸出管理強化法案を全会一致で可決 下院に可決を要請（ビジネス＋IT） Yahoo!",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "中国主導の世界AI協力機構始動―加盟国支援を通じた国際ルール形成での影響力拡大と中国製AIの海外展開 #エキスパートトピ（佐藤仁） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZklqWXhRTkNoM0NwelU2SF9MTXlBUzY0R244cDFHWkFNdEpVN3pPUTAxQlI4bVFPYnF1WVlRMUloeGRIUWZ4dWZWdTFrZmZCZXAwVGh1elExTlQybFVHckVHUC1BaTA1a2dDVGlxZTFBTHYyNEZNNWVXeURoM3Vvb0lyVDF2SU9y?oc=5",
+      "pubDate": "2026-12-20T22:01:07Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "中国主導の世界AI協力機構始動―加盟国支援を通じた国際ルール形成での影響力拡大と中国製AIの海外展開 #エキスパートトピ（佐藤仁） - エキスパート Yaho…",
+      "summaryLines": [
+        "中国主導の世界AI協力機構始動―加盟国支援を通じた国際ルール形成での影響力拡大と中国製AIの海外展開 #エキスパートトピ（佐藤仁） - エキスパート Yahoo!",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "最新画像生成AI「Nano Banana 3」が自動レイヤー分割&透明背景対応に?!【akutaji Vol.410】 - Jetstream",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fVy12SkVHWWFHQXZXQ3R0YXZtRlpjdjlrU0NGV1JyQmRiMjlGam5PdzFJbzdWeUxXNDQtU0xKUFZONkR3YmJ1eGpodG9WZnVBLXUyclM5NFZMUG5hRjI4SlNhUnluLXlpOXo4Y1pISWFpdDlHTXR4TzJB?oc=5",
+      "pubDate": "2026-12-20T22:00:00Z",
+      "source": "Google News: 生成AI",
+      "category": "画像生成AI",
+      "memo": "最新画像生成AI「Nano Banana 3」が自動レイヤー分割&透明背景対応に?!【akutaji Vol.410】 Jetstream",
+      "summaryLines": [
+        "最新画像生成AI「Nano Banana 3」が自動レイヤー分割&透明背景対応に?",
+        "制作現場の効率化と、権利・品質管理の両方に関わります。",
+        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
+      ]
+    },
+    {
+      "title": "アステラス、AI創薬で成果…PROTACやADCでも手応え、細胞・遺伝子にも展開 - Answers（アンサーズ）",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PdWdNTzhQaWZVUi1CYVQ1cThhOWh0dHdkekk0bmJiT2o4M2FWTHFRcV9kNzQtSWJtajMxejZPNTlGbVBYMkk4a2d1MW9TNW1hbFJQTERMOA?oc=5",
+      "pubDate": "2026-12-20T21:45:00Z",
+      "source": "Google News: AI",
+      "category": "医療AI",
+      "memo": "アステラス、AI創薬で成果…PROTACやADCでも手応え、細胞・遺伝子にも展開 Answers（アンサーズ）",
+      "summaryLines": [
+        "アステラス、AI創薬で成果…PROTACやADCでも手応え、細胞・遺伝子にも展開 Answers（アンサーズ）",
+        "医療現場での安全性、精度、運用体制に関わる動きです。",
+        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
+      ]
+    },
+    {
+      "title": "サージAI、中国市場へのデータ販売を終了へ…米議会の懸念を受けて - Business Insider Japan",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXJTTHhiVVNaTV9JSkFoazRRU2FUU3U4cnJKOUoyN25USXVzVWNBcGRxLWJfajNfZXpXa1g3Wi1uMF9pQXFWNHhwMmNBU2s5ckNsTWo5MlZjaGMzbTJDakp2RFdOREQ4aV9YdUw3aE5Ybl93Vkx4c3poXzFobXdfVg?oc=5",
+      "pubDate": "2026-12-20T21:45:00Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "サージAI、中国市場へのデータ販売を終了へ…米議会の懸念を受けて Business Insider Japan",
+      "summaryLines": [
+        "サージAI、中国市場へのデータ販売を終了へ…米議会の懸念を受けて Business Insider Japan",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
+      ]
+    },
+    {
+      "title": "2026年のAI関連の求人が前年比173．1％増に、半分以上は北京―中国 - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KZmUwU1JJMU1OaXNxLW40OWdDS1lnMDBjZ1gtM0ktVjE1eXVkYjM1czY4Rlp5X255QmdHa2tuemZINTJVUGFXYUw2MHR4TUg4YmVVWkdZUFVOeEhqaW5F?oc=5",
+      "pubDate": "2026-12-20T21:00:01Z",
+      "source": "Google News: 中国 AI",
+      "category": "中国AI",
+      "memo": "2026年のAI関連の求人が前年比173．1％増に、半分以上は北京―中国 ライブドアニュース",
+      "summaryLines": [
+        "2026年のAI関連の求人が前年比173．1％増に、半分以上は北京―中国 ライブドアニュース",
+        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
+        "まどかAI観測所では、日本や海外市場への影響を見ます。"
       ]
     },
     {
@@ -223,71 +418,6 @@
       ]
     },
     {
-      "title": "G20閉幕後の米中首脳会談におけるAI協議―開発競争と安全策、先端半導体の輸出規制（佐藤仁） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2YtaHc1ekpBdndId3FSWTRoWUFiSE5zLURnYlFiNnRpaW11MktpcFdIci0zUFowOXlfSm1QR2dFaU9pWkJzZjBrbG01cnA1eTNMaWdaVEViYWpOYVR5Q011Y1RqR21aVzhGQjliQnYybFhJR09mOTRoNTVLTlhhV2JOWVAtSXhq?oc=5",
-      "pubDate": "2026-12-20T10:00:13Z",
-      "source": "Google News: AI",
-      "category": "AI規制・著作権",
-      "memo": "G20閉幕後の米中首脳会談におけるAI協議―開発競争と安全策、先端半導体の輸出規制（佐藤仁） - エキスパート Yahoo!ニュース",
-      "summaryLines": [
-        "G20閉幕後の米中首脳会談におけるAI協議―開発競争と安全策、先端半導体の輸出規制（佐藤仁） - エキスパート Yahoo!",
-        "AI利用ルールやクリエイター保護の実務に関わる論点です。",
-        "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
-      ]
-    },
-    {
-      "title": "最終記事：著作権とクリエイティブ・スタンダードの問題 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSGd2VTc1VGdsSzh1dW1PODVIdXlGS3V1Y1JxRlFpc2xvTjBWU1dwM1g1U2I0WWxjUG5tUjNfNGJ4TE85ZWQ5cHoydXJHb3NfUUdKOWFQb2Y1bThha19tWmtOSlBkQkdnR21ZNzN0Y216cmYwVVVKV3lmS3JlMlRXVg?oc=5",
-      "pubDate": "2026-12-20T09:47:13Z",
-      "source": "Google News: AI 著作権",
-      "category": "AI規制・著作権",
-      "memo": "最終記事：著作権とクリエイティブ・スタンダードの問題 Vietnam.vn",
-      "summaryLines": [
-        "最終記事：著作権とクリエイティブ・スタンダードの問題 Vietnam.",
-        "AI利用ルールやクリエイター保護の実務に関わる論点です。",
-        "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
-      ]
-    },
-    {
-      "title": "米国は、中国と関連のあるAIチップに対する監視を強化している。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUjhQWVFNdXBkR01jQzRwYjdka3hQbTl4Z1RlZEdTR01LWTVNano1UUU4bWJGbG5Tc015RklidnNRVXEzNlZmY2h3bGota0FQSmY5eFZ0UzlyQU51eVBvM25JNXNjNlA1MlpSNTY1OVJoVDhzQ3UtcUpQQjk1cTRSeTA2RF9TdEJaN3c?oc=5",
-      "pubDate": "2026-12-20T09:31:09Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "米国は、中国と関連のあるAIチップに対する監視を強化している。 Vietnam.vn",
-      "summaryLines": [
-        "米国は、中国と関連のあるAIチップに対する監視を強化している。",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "ペットと飼い主をつなぐ 中国で進むスマート製品開発 - 36Kr Japan",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JSFJCa2VJSUc2Vm1iWE5XQzcyZUxJcm00TlE3c2xOU1dpWUFVcXR5cXp4YlRyRVFXSzlF?oc=5",
-      "pubDate": "2026-12-20T09:02:46Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "ペットと飼い主をつなぐ 中国で進むスマート製品開発 36Kr Japan",
-      "summaryLines": [
-        "ペットと飼い主をつなぐ 中国で進むスマート製品開発 36Kr Japan",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "正月用品の生産最盛期、AI活用も 中国・義烏市 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80M25DcG43Q1dNcDlhcjlvN1VGODlTV1FrWG5KODA3VVBYUHp1X0l2ZU92eHYxNURwT2JLOUh4Rld1MGlJTXBnRURsMXRLLVREcVBFdmJVYktaZkJYQm9OMmkzOGVBbG5zSkw3U0JB?oc=5",
-      "pubDate": "2026-12-20T08:59:39Z",
-      "source": "Google News: 中国 AI",
-      "category": "中国AI",
-      "memo": "正月用品の生産最盛期、AI活用も 中国・義烏市 au Webポータル",
-      "summaryLines": [
-        "正月用品の生産最盛期、AI活用も 中国・義烏市 au Webポータル",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
       "title": "字節跳動の動画生成モデル「Seedance 2.6」、公開直後に提携先が「決別」表明 中国AI動画モデル競争は価格とエコシステムの攻防へ - BigGo ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52R2ZkeFRHVnRiUUxoMWpOVmFrV0kwSzE5Qm5RZ0JYYXJxNUtpelZaVTZBa29scm8yTmxwVUR3V2pHSV9McnR3VGVKdjVVNHhrU1kzSUdiMkNFVVVBY0hEUnhsWldnMENqUmpOMnFvN01ma29F?oc=5",
       "pubDate": "2026-12-20T07:10:15Z",
@@ -301,23 +431,10 @@
       ]
     },
     {
-      "title": "あなたの「お口年齢」ＡＩで算出 歯科医ら、新サービス開発 - 沖縄タイムス社",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ILUJiOTUwTHJjV0xTdHJFQ0t1a1RWejBXMXFfZmtRODhaSWRfNHc0OVdod2VaTGpvU0dpYUszd0JFYzJjZzV0dEJxZDBHUzh6ZnZ5WXdLYjlTckstZHc?oc=5",
-      "pubDate": "2026-12-20T05:22:43Z",
-      "source": "Google News: 医療AI",
-      "category": "医療AI",
-      "memo": "あなたの「お口年齢」ＡＩで算出 歯科医ら、新サービス開発 沖縄タイムス社",
-      "summaryLines": [
-        "あなたの「お口年齢」ＡＩで算出 歯科医ら、新サービス開発 沖縄タイムス社",
-        "医療現場での安全性、精度、運用体制に関わる動きです。",
-        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
-      ]
-    },
-    {
       "title": "〝服を脱がすアプリ〟なぜAI画像の「印」は性的ディープフェイクの被害者を守れないのか（尾藤克之） - エキスパート - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkV5ekgydW11aHItakNwZXZzZGh4bzNGVDdMMXhSalBxUTVsN3F1ZjcwNFZwZ0JMeUtheXN6WHMtbWEzTk9MWTRVeEFVR3g1RWxsLXFBYWJiRElKaEhKMnY1SUlBbHI4WUo1aURycFRiVmU3V2JlVlc4dzh5blN3bHE3dGVZZUZ3?oc=5",
       "pubDate": "2026-12-20T03:39:45Z",
-      "source": "Google News: 生成AI",
+      "source": "Google News: 画像生成AI",
       "category": "画像生成AI",
       "memo": "〝服を脱がすアプリ〟なぜAI画像の「印」は性的ディープフェイクの被害者を守れないのか（尾藤克之） - エキスパート Yahoo!ニュース",
       "summaryLines": [
@@ -330,50 +447,11 @@
       "title": "【今週のAIツール・ニュース総まとめ】Metaの動画・画像生成AIモデルとMuseの新機能/動画生成AI「Kling 4.5 Preview、PixVerse V7、Seedance 2.6」 - ライブドアニュース",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RTU84QU1rVlRTaGEtVEZQUmxneDl1ZmxGeE5hY3RNZ19GUmkzTHJkb2pmSTJHczY3bHdMb1d5RUFpT1kwYktFNElHVUUxTlVHdjhZYW53STNOUnU3elVn?oc=5",
       "pubDate": "2026-12-20T03:14:53Z",
-      "source": "Google News: 生成AI",
+      "source": "Google News: 画像生成AI",
       "category": "動画生成AI",
       "memo": "【今週のAIツール・ニュース総まとめ】Metaの動画・画像生成AIモデルとMuseの新機能/動画生成AI「Kling 4.5 Preview、PixVerse…",
       "summaryLines": [
         "【今週のAIツール・ニュース総まとめ】Metaの動画・画像生成AIモデルとMuseの新機能/動画生成AI「Kling 4.",
-        "広告、教育、SNS向け動画制作のワークフローに影響します。",
-        "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
-      ]
-    },
-    {
-      "title": "Kling 4.5 Preview登場！ 動画生成AIが最大45秒の一括生成とドラフトモードに対応 - AppBank",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRkJUei1CXzJiNUwtZzFRX1lrVHBlblFoaFRsdUNaZ1gwTnlRUXBmbHEtcGozUUVTbE1Rd2RVQWVHLUJnNnRVZWp5SFRVVHkwNlZES1RRS0UwaWFma0g5c18zdERQTjBiYVE?oc=5",
-      "pubDate": "2026-12-20T02:20:00Z",
-      "source": "Google News: 生成AI",
-      "category": "動画生成AI",
-      "memo": "Kling 4.5 Preview登場！ 動画生成AIが最大45秒の一括生成とドラフトモードに対応 AppBank",
-      "summaryLines": [
-        "Kling 4.",
-        "広告、教育、SNS向け動画制作のワークフローに影響します。",
-        "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
-      ]
-    },
-    {
-      "title": "動画生成AI「PixVerse V7」、最大60秒を一度に生成 1080pで1秒22円 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ranFodHZYZGZOSnUyd2V3dTlscnBfcllsZDk5NE4xMlZMelhIekxYeUo3YjJrUVhOM3hKekVvR2hZX005OXhnVlJibEQ0OGw4alNVN05GRkdEU3N5WVlHU1RnQzB4eHg1WnZGVHJHWHB1OFRRUGRWTmNMbENUaXc?oc=5",
-      "pubDate": "2026-12-20T01:30:30Z",
-      "source": "Google News: AI",
-      "category": "動画生成AI",
-      "memo": "動画生成AI「PixVerse V7」、最大60秒を一度に生成 1080pで1秒22円 Yahoo!ニュース",
-      "summaryLines": [
-        "動画生成AI「PixVerse V7」、最大60秒を一度に生成 1080pで1秒22円 Yahoo!",
-        "広告、教育、SNS向け動画制作のワークフローに影響します。",
-        "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
-      ]
-    },
-    {
-      "title": "デジタルハリウッド大学、ByteDanceの動画生成AI「Seedance」を2027年1月に全学導入。産学連携で映像クリエイターの育成へ - Brand New Creativity",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RV09xanRzX1VZWm1xY2U0NzA3eGJ4UlBqa1NoSGxVVkQxY09pTERlMFplVVM5QTJUb01XSXpnckRzd0RjV1hoZndVd2NtOWJoSkVqcDFRdWU?oc=5",
-      "pubDate": "2026-12-20T01:30:03Z",
-      "source": "Google News: 生成AI",
-      "category": "動画生成AI",
-      "memo": "デジタルハリウッド大学、ByteDanceの動画生成AI「Seedance」を2027年1月に全学導入。産学連携で映像クリエイターの育成へ Brand New…",
-      "summaryLines": [
-        "デジタルハリウッド大学、ByteDanceの動画生成AI「Seedance」を2027年1月に全学導入。",
         "広告、教育、SNS向け動画制作のワークフローに影響します。",
         "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
       ]
@@ -405,19 +483,6 @@
       ]
     },
     {
-      "title": "ニューズウィークがオープンAI提訴 記事利用めぐり初の集団訴訟か [AIの時代] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1OW5sQXlZMTNzRlZiNEhKcERJdWV5aXRqV0NTNHByNDFKODZxV3JvcWhQUkVRTDNNNDRuZDFUYTRDb3hKQW5JV0ViVXBuNjd5eTBmVzVRUngxcUNXTm91SnVCZFY4SHM?oc=5",
-      "pubDate": "2026-12-19T06:00:00Z",
-      "source": "Google News: AI 著作権",
-      "category": "AI規制・著作権",
-      "memo": "ニューズウィークがオープンAI提訴 記事利用めぐり初の集団訴訟か [AIの時代] 朝日新聞",
-      "summaryLines": [
-        "ニューズウィークがオープンAI提訴 記事利用めぐり初の集団訴訟か [AIの時代] 朝日新聞",
-        "AI利用ルールやクリエイター保護の実務に関わる論点です。",
-        "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
-      ]
-    },
-    {
       "title": "Appleは特許紛争で2ドル支払うことに",
       "link": "https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/",
       "pubDate": "2026-12-19T04:00:00Z",
@@ -431,19 +496,6 @@
       ]
     },
     {
-      "title": "第5回：医師が使う医療AIはどこまで来たか：画像・問診・記録，いま自院で使えるもの - 日本医事新報社",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Uci13RlZ3aElKN1c2Y0w5U01ORWxvSDB2bjRqZG9qdk5zZ0pBUjZHd185bXV0a3B1dVQ5NEN1dmlMOENUUVhrWTNsNkRvNjZs?oc=5",
-      "pubDate": "2026-12-19T01:25:31Z",
-      "source": "Google News: 医療AI",
-      "category": "医療AI",
-      "memo": "第5回：医師が使う医療AIはどこまで来たか：画像・問診・記録，いま自院で使えるもの 日本医事新報社",
-      "summaryLines": [
-        "第5回：医師が使う医療AIはどこまで来たか：画像・問診・記録，いま自院で使えるもの 日本医事新報社",
-        "医療現場での安全性、精度、運用体制に関わる動きです。",
-        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
-      ]
-    },
-    {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "pubDate": "2026-12-18T22:37:33Z",
@@ -454,58 +506,6 @@
         "Deals where one company acquires both talent and technology from another have become common…",
         "AI利用ルールやクリエイター保護の実務に関わる論点です。",
         "まどかAI観測所では、実務で何を変える必要があるかを見ます。"
-      ]
-    },
-    {
-      "title": "医療カルテ、AI駆使の自動化広がる 医師の働き方改革を後押し - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYUY3Vjc4enEyWWI4RjdHMFJ6eVFSdXlaOUZUak9JSFppSjU1bGVqTS10a1hxMTQ3endtYjJqb0MwNDVhaDFqckZkcVVKMEhiZzB4dXZkdGwxT3pYakcyZVZ3cy1BU2NVM1ZXdw?oc=5",
-      "pubDate": "2026-12-18T17:00:00Z",
-      "source": "Google News: 医療AI",
-      "category": "医療AI",
-      "memo": "医療カルテ、AI駆使の自動化広がる 医師の働き方改革を後押し 日本経済新聞",
-      "summaryLines": [
-        "医療カルテ、AI駆使の自動化広がる 医師の働き方改革を後押し 日本経済新聞",
-        "医療現場での安全性、精度、運用体制に関わる動きです。",
-        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
-      ]
-    },
-    {
-      "title": "『医療AIインテリジェンス：次世代医療事務と病院経営の自動化2017』 発刊のお知らせ - RBB TODAY",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoMlBHdmZnT1YxMWtMQ2NfVWo0d2M3M01ValBKX3NmNnJ5bDRJb1FqXzVMSG43amVPSFg4Y3ZCTzY2MUpwT1BQQy02cDV3VGZzMTkzR1JOblBOTGxNb0NTR2JWbGpqci1PU21jTTd6d0xlUml6WmkydQ?oc=5",
-      "pubDate": "2026-12-18T14:10:02Z",
-      "source": "Google News: 医療AI",
-      "category": "医療AI",
-      "memo": "『医療AIインテリジェンス：次世代医療事務と病院経営の自動化2017』 発刊のお知らせ RBB TODAY",
-      "summaryLines": [
-        "『医療AIインテリジェンス：次世代医療事務と病院経営の自動化2017』 発刊のお知らせ RBB TODAY",
-        "医療現場での安全性、精度、運用体制に関わる動きです。",
-        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
-      ]
-    },
-    {
-      "title": "生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される - ライフハッカー",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG5DQkxFTGZreHkxc0EtRThEZWwtSjduT241ZXVFdlFueE0wR1U2QmZaVmNkVnVkZUhKZG5pWlpnVzlIRkNuT29Dc182VEM3X0d4RzY0YUxCRzNUQ29vLTIyVURIdUNMZUV1dUpBczg3QzJqVE1LcExTQnFpUTM1ejh6UDRoTUdkVXZxVE9pQThaY0U?oc=5",
-      "pubDate": "2026-12-18T11:00:00Z",
-      "source": "Google News: 画像生成AI",
-      "category": "画像生成AI",
-      "memo": "生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される ライフハッカー",
-      "summaryLines": [
-        "生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される ライフハッカー",
-        "制作現場の効率化と、権利・品質管理の両方に関わります。",
-        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
-      ]
-    },
-    {
-      "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
-      "pubDate": "2026-12-18T10:08:51Z",
-      "source": "ITmedia NEWS",
-      "category": "医療AI",
-      "memo": "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。人命や重要インフラなどに…",
-      "summaryLines": [
-        "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。",
-        "医療現場での安全性、精度、運用体制に関わる動きです。",
-        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
       ]
     },
     {
@@ -538,39 +538,13 @@
       "title": "中国・快手、動画生成AI「Kling 4.5 Preview」公開 1回で最長45秒、アニメのカット割りや音声までまとめて生成 - Ledge.ai",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NSDhQNWc1OHJBUFlHYXpkME80THlBeWNIMGx6N0htUFhsdEx5YUgyX2paT1ZzQkc3UnJsaVVtbGtma3VXRDExd0dOSFNacm9Yc1J0eW1HUWk5bmVYa25sa2h0dmUtS09GRVNJ?oc=5",
       "pubDate": "2026-12-18T06:03:51Z",
-      "source": "Google News: 生成AI",
+      "source": "Google News: 中国 AI",
       "category": "動画生成AI",
       "memo": "中国・快手、動画生成AI「Kling 4.5 Preview」公開 1回で最長45秒、アニメのカット割りや音声までまとめて生成 Ledge.ai",
       "summaryLines": [
         "中国・快手、動画生成AI「Kling 4.",
         "広告、教育、SNS向け動画制作のワークフローに影響します。",
         "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
-      ]
-    },
-    {
-      "title": "NEC、医療クラウド基盤「MegaOak Cloud Gateway」が臨床支援AIと連携 電子カルテ端末で医学情報検索 - 医療テックニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fZG5vUmJxNzVzbzF0R21fSE8zdzFRWmRRNTNxSm1VY3NKaHN2ZFYwREJNM3JJZmh2SndzRjNMOUZFMmRnQVlBVEpCYk90bmJQYXg1N3dYV1FjUHF4T3M0bQ?oc=5",
-      "pubDate": "2026-12-18T05:34:01Z",
-      "source": "Google News: 医療AI",
-      "category": "医療AI",
-      "memo": "NEC、医療クラウド基盤「MegaOak Cloud Gateway」が臨床支援AIと連携 電子カルテ端末で医学情報検索 医療テックニュース",
-      "summaryLines": [
-        "NEC、医療クラウド基盤「MegaOak Cloud Gateway」が臨床支援AIと連携 電子カルテ端末で医学情報検索 医療テックニュース",
-        "医療現場での安全性、精度、運用体制に関わる動きです。",
-        "まどかAI観測所では、臨床で本当に使える形になるかを見ます。"
-      ]
-    },
-    {
-      "title": "チュチュアンナが生成AIによるインナー着用画像の制作を本格導入 - とれまがニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4bGpBRVlrMVVYVDRqNmlKSVBqRUY3S1Vqbmw4OHZBSTY2eG5ocmotcDRtaC1MTnpoUXAyQ0Y4ZURpV3ZSRnUtcTh6RWEwTGtjWTlsWUlETU1qd0xiOVFJ?oc=5",
-      "pubDate": "2026-12-18T05:31:44Z",
-      "source": "Google News: 画像生成AI",
-      "category": "画像生成AI",
-      "memo": "チュチュアンナが生成AIによるインナー着用画像の制作を本格導入 とれまがニュース",
-      "summaryLines": [
-        "チュチュアンナが生成AIによるインナー着用画像の制作を本格導入 とれまがニュース",
-        "制作現場の効率化と、権利・品質管理の両方に関わります。",
-        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
       ]
     },
     {
@@ -587,19 +561,6 @@
       ]
     },
     {
-      "title": "福岡県議会がAIで視察写真改ざん 獣医師会と県の癒着も判明 40年以上継続（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lU19xb2l0eG9GRG9SZ2x3MVU3RWJtekhIX0ZBWFNpWWR4ZjhzSm9qZ3VuX1NjT3U0MVlRVzFadTBYeUM3dlVwbENqQjVXbE55VWtUekY1cFVXTHVENWNPUm9XZkhHZ1dCbnJhSU5sZ18xM3kyR0pxaUYyd0YzMkk?oc=5",
-      "pubDate": "2026-12-18T03:15:33Z",
-      "source": "Google News: 画像生成AI",
-      "category": "画像生成AI",
-      "memo": "福岡県議会がAIで視察写真改ざん 獣医師会と県の癒着も判明 40年以上継続（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "summaryLines": [
-        "福岡県議会がAIで視察写真改ざん 獣医師会と県の癒着も判明 40年以上継続（テレビ朝日系（ANN）） Yahoo!",
-        "制作現場の効率化と、権利・品質管理の両方に関わります。",
-        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
-      ]
-    },
-    {
       "title": "子供のSNS、年齢制限見送り 事業者に確認義務付け 「ガチャ課金」も規制へ こども庁",
       "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004176/",
       "pubDate": "2026-12-18T03:02:38Z",
@@ -613,29 +574,55 @@
       ]
     },
     {
-      "title": "AIメディアコンテンツ制作ツールの世界産業レポート2026：市場シェア、競争状況、成長率10.1%分析 - Newscast.jp",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaRWsyVmdmWS1md2IwZVNPWXlmRkFCSUNUNlBhbEVUTi1NWnFVMzk0T25VbkxTdE1wdXBuVUYwWTR4TDg2c0RkazBiWGo2bnc?oc=5",
-      "pubDate": "2026-12-18T01:34:00Z",
+      "title": "テンセントが画像生成AI「Hy Image3.5」を発表、前世代比で総合性能3割超向上 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yeVhwbWNXT2p3Y3RjYWlPVWVpcjhjT2U3V0F1bUJRd3BrQ1lTUnJNQ2k5aGRmRkdPZTJ1STZ5ZDJmR09jcHlReWs3VTF4YkNYWE8xdXBYcVlBbTdGRVJza0JCalpiMEZlSHRCTHc3UQ?oc=5",
+      "pubDate": "2026-12-17T08:54:31Z",
       "source": "Google News: 画像生成AI",
       "category": "画像生成AI",
-      "memo": "AIメディアコンテンツ制作ツールの世界産業レポート2026：市場シェア、競争状況、成長率10.1%分析 Newscast.jp",
+      "memo": "テンセントが画像生成AI「Hy Image3.5」を発表、前世代比で総合性能3割超向上 TradingView",
       "summaryLines": [
-        "AIメディアコンテンツ制作ツールの世界産業レポート2026：市場シェア、競争状況、成長率10.",
+        "テンセントが画像生成AI「Hy Image3.",
         "制作現場の効率化と、権利・品質管理の両方に関わります。",
         "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
       ]
     },
     {
-      "title": "ずんだもん、公式監修のもと画像生成AI用の追加学習モデル「LoRA」を公開 権利元が語る“絵師に迷惑をかけない”試み - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0JtZDRhcjhHLWNCOGtJMmFmZ1YwMDJUdHpCNFRsanh3Mm9EWHpTMW5UNzNLWlJxWHBxS25WNkFVa0l3STJWdjRBU2J2WmJtMDk1NzViQTlFNXBpa0d6NDI4QWtpWkRNTzllcDRINGVoc0hjaXd4T0wwZUg2LXc1ZjJCdF9iczBrdzJMX2R3?oc=5",
-      "pubDate": "2026-11-24T08:00:00Z",
+      "title": "メタ、動画・画像生成AI「Muse Video 2」と「Muse Image 2」提供開始（あたらしい経済） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q0RSSjN4QU03RTF6S3o5bWZVcm5NQ1kxYzk0ZnpDZExjVzdYY09qUE1PRHVXRHMxb2QybWJWdE9OcS1nT1kyU0h5Ny0wRWNTVmNqOXFLWTIwOG0tNDk3ZWNaeEloNkQtTTc1WTRfRVdka25EWmtpeG9kSW0ydnM?oc=5",
+      "pubDate": "2026-12-17T07:24:46Z",
       "source": "Google News: 画像生成AI",
-      "category": "医療ライター",
-      "memo": "ずんだもん、公式監修のもと画像生成AI用の追加学習モデル「LoRA」を公開 権利元が語る“絵師に迷惑をかけない”試み Yahoo!ニュース",
+      "category": "画像生成AI",
+      "memo": "メタ、動画・画像生成AI「Muse Video 2」と「Muse Image 2」提供開始（あたらしい経済） Yahoo!ニュース",
       "summaryLines": [
-        "ずんだもん、公式監修のもと画像生成AI用の追加学習モデル「LoRA」を公開 権利元が語る“絵師に迷惑をかけない”試み Yahoo!",
-        "医療情報の作成、監修、読者への伝え方に影響します。",
-        "まどかAI観測所では、AI下書きと人間の監修の分担を見ます。"
+        "メタ、動画・画像生成AI「Muse Video 2」と「Muse Image 2」提供開始（あたらしい経済） Yahoo!",
+        "制作現場の効率化と、権利・品質管理の両方に関わります。",
+        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
+      ]
+    },
+    {
+      "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース - GIGAZINE",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oS3ZqNnlEUXdRRkZQTWxSX3RQcXFuY0FQV1BCRHNldEdVU0FSNHZkTEF6NmxxbEdNdXJsMV9DblY3TG1HQ1hSOElpQjQ0TTAwQldqaXBUUWo1bUpHRUxRN25B?oc=5",
+      "pubDate": "2026-12-17T02:19:00Z",
+      "source": "Google News: 画像生成AI",
+      "category": "動画生成AI",
+      "memo": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース GIGAZINE",
+      "summaryLines": [
+        "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース GIGAZINE",
+        "広告、教育、SNS向け動画制作のワークフローに影響します。",
+        "まどかAI観測所では、動画制作のコストと信頼性の変化を見ます。"
+      ]
+    },
+    {
+      "title": "エクサベース AI、Googleの最新画像生成モデル「Nano Banana 3」を提供開始 ～背景が透明なロゴやアイコンを直接生成できる画像生成モデル - 株式会社エクサウィザーズ",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XTEhCMFUtVThQVVpJY0JHV2o3NjFoTGluMlJxbFhKeWIyeV9SNzExemlKOFdWTEk5OGlJTE4xVzVuWk5veHVCei1nbmZ3ZTQ?oc=5",
+      "pubDate": "2026-12-15T23:34:05Z",
+      "source": "Google News: 画像生成AI",
+      "category": "画像生成AI",
+      "memo": "エクサベース AI、Googleの最新画像生成モデル「Nano Banana 3」を提供開始 ～背景が透明なロゴやアイコンを直接生成できる画像生成モデル 株式…",
+      "summaryLines": [
+        "エクサベース AI、Googleの最新画像生成モデル「Nano Banana 3」を提供開始 ～背景が透明なロゴやアイコンを直接生成できる画像生成モデル 株式会社エクサウィザーズ",
+        "制作現場の効率化と、権利・品質管理の両方に関わります。",
+        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
       ]
     }
   ],
