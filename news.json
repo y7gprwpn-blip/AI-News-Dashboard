@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-31T04:24:37.489104Z",
+  "updated": "2026-12-31T13:41:51.851114Z",
   "items": [
+    {
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "pubDate": "2026-12-31T12:00:00Z",
+      "source": "The Verge AI",
+      "category": "AI全般",
+      "memo": "At the start of the year, Meta's new AI data center in rural Louisiana was expe…",
+      "summaryLines": [
+        "At the start of the year, Meta's new AI data center in rural Louisiana was expected to cons…",
+        "AIの使われ方や競争環境が変わる可能性があります。",
+        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
+      ]
+    },
+    {
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "link": "https://gigazine.net/news/20261231-crawl4ai/",
+      "pubDate": "2026-12-31T06:00:00Z",
+      "source": "GIGAZINE",
+      "category": "AI全般",
+      "memo": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があ…",
+      "summaryLines": [
+        "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。",
+        "AIの使われ方や競争環境が変わる可能性があります。",
+        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
+      ]
+    },
     {
       "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
       "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
@@ -75,32 +101,6 @@
       "memo": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation…",
       "summaryLines": [
         "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests so…",
-        "AIの使われ方や競争環境が変わる可能性があります。",
-        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
-      ]
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "pubDate": "2026-12-30T15:27:00Z",
-      "source": "TechCrunch",
-      "category": "AI全般",
-      "memo": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go…",
-      "summaryLines": [
-        "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-        "AIの使われ方や競争環境が変わる可能性があります。",
-        "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
-      ]
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "pubDate": "2026-12-30T14:28:47Z",
-      "source": "The Verge AI",
-      "category": "AI全般",
-      "memo": "The FBI is reportedly investigating the cyberattack against Google that enabled…",
-      "summaryLines": [
-        "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to…",
         "AIの使われ方や競争環境が変わる可能性があります。",
         "まどかAI観測所では、どの仕事や生活シーンに広がるかを見ます。"
       ]
@@ -194,32 +194,6 @@
         "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents o…",
         "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
         "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "pubDate": "2026-12-28T15:13:10Z",
-      "source": "The Verge AI",
-      "category": "中国AI",
-      "memo": "President Donald Trump says he won't sign an export control bill limiting China…",
-      "summaryLines": [
-        "President Donald Trump says he won't sign an export control bill limiting China's access to…",
-        "中国企業や政策の動きは、価格競争や技術潮流を見る材料になります。",
-        "まどかAI観測所では、日本や海外市場への影響を見ます。"
-      ]
-    },
-    {
-      "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
-      "link": "https://gigazine.net/news/20261228-canva-ai-report/",
-      "pubDate": "2026-12-28T11:00:00Z",
-      "source": "GIGAZINE",
-      "category": "画像生成AI",
-      "memo": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCan…",
-      "summaryLines": [
-        "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。",
-        "制作現場の効率化と、権利・品質管理の両方に関わります。",
-        "まどかAI観測所では、制作工程と著作権対応の変化を見ます。"
       ]
     }
   ],
